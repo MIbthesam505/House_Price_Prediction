@@ -1,7 +1,3 @@
-Here’s a professional **README.md** draft for your GitHub project **House Price Prediction**:
-
----
-
 # 🏡 House Price Prediction
 
 This project predicts house prices using machine learning techniques based on various features such as the number of rooms, location, square footage, and more. The goal is to analyze the dataset, build predictive models, and evaluate their performance to determine the most effective approach.
@@ -142,4 +138,5 @@ Contributions are welcome!
 This project is licensed under the **MIT License**.
 
 ---
+
 
